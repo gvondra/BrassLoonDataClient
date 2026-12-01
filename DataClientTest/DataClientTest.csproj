@@ -16,7 +16,7 @@
 
 	<ItemGroup>
 		<PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.14.*" />
-		<PackageReference Include="Moq" Version="4.20.*" />
+		<PackageReference Include="Moq" Version="4.21.*" />
 		<PackageReference Include="MSTest" Version="3.9.*" />
 		<PackageReference Include="coverlet.collector" Version="6.0.*">
 			<PrivateAssets>all</PrivateAssets>

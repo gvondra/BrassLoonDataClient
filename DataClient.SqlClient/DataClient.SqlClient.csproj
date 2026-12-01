@@ -11,8 +11,8 @@
 		<Product>Brass Loon</Product>
 		<Description>SQL Server Support</Description>
 		<PackageLicenseExpression>GPL-3.0-only</PackageLicenseExpression>
-		<Version>4.0.0-prerelease.1</Version>
-		<AssemblyVersion>4.0.0.1</AssemblyVersion>
+		<Version>4.0.0-prerelease.2</Version>
+		<AssemblyVersion>4.0.0.2</AssemblyVersion>
 		<PackageReleaseNotes></PackageReleaseNotes>
 		<GeneratePackageOnBuild>true</GeneratePackageOnBuild>
 	</PropertyGroup>
@@ -28,7 +28,7 @@
 	</PropertyGroup>
 
 	<ItemGroup>
-		<PackageReference Include="Azure.Identity" Version="[1.13.1,2.0)" />
+		<PackageReference Include="Azure.Identity" Version="[1.18,2.0)" />
 		<PackageReference Include="Microsoft.Data.SqlClient" Version="[5.2.2,6)" />
 	</ItemGroup>
 
